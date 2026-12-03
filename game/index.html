@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Row — Night Market Tycoon</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game" aria-label="Lantern Row: a night market tycoon game. Build stalls on the plots, hire hands, serve customers, and reach $2,500 net worth by Day 14."></canvas>
+
+  <div id="topbar">
+    <div class="tb-title">Lantern Row</div>
+    <div class="tb-stat"><span class="tb-label">Cash</span><span id="hud-money" class="tb-value">$300</span></div>
+    <div class="tb-stat"><span class="tb-label">Day</span><span id="hud-day" class="tb-value">Day 1 / 14</span></div>
+    <div class="tb-stat"><span class="tb-label">Fame</span><span id="hud-fame" class="tb-value">★ 5</span></div>
+    <div class="tb-stat"><span class="tb-label">Served</span><span id="hud-served" class="tb-value">0 served</span></div>
+    <div class="tb-stat"><span class="tb-label">Net worth</span><span id="hud-worth" class="tb-value">Worth $300 / $2500</span></div>
+    <div class="tb-stat tb-event"><span id="hud-event" class="tb-value"></span></div>
+    <div class="tb-buttons">
+      <button id="btn-speed" title="Cycle day speed (F)">1x</button>
+      <button id="btn-pause" title="Pause (P)">Pause</button>
+      <button id="btn-endday" title="Close the day early">End Day</button>
+      <button id="btn-sound" title="Toggle sound">Sound</button>
+      <button id="btn-help" title="How to play">Help</button>
+    </div>
+  </div>
+  <div id="daybar"><div id="daybar-fill"></div></div>
+
+  <div id="panel" class="hidden">
+    <div class="panel-head"><span id="panel-title">Plot</span><button id="panel-close" title="Close">×</button></div>
+    <div id="panel-body"></div>
+    <div id="panel-actions">
+      <button id="panel-upgrade">Upgrade ($150)</button>
+      <button id="panel-hire">Hire hand ($25/day)</button>
+      <button id="panel-fire">Let go</button>
+      <button id="panel-demolish" class="danger">Demolish</button>
+    </div>
+  </div>
+
+  <div id="buildbar"></div>
+  <div id="toast" class="hidden"></div>
+
+  <div id="overlay-title" class="overlay">
+    <div class="card">
+      <h1>Lantern Row</h1>
+      <p class="tagline">A night market tycoon</p>
+      <p>Fourteen nights to turn an empty square into the town's favourite market.
+      Build stalls on the plots, hire hands to serve faster, keep the queues short
+      and the lanterns lit — and reach <b>$2,500 net worth</b> by the end of Day 14.</p>
+      <p class="how">Click a plot, then pick a stall below — or press 1–6.
+      Customers walk in from the gate, queue, pay and leave happy.
+      Impatient ones storm off and cost you fame. <b>Space</b> starts, <b>P</b> pauses,
+      <b>F</b> speeds the day, <b>Esc</b> deselects.</p>
+      <p id="best-line" class="best"></p>
+      <button id="btn-start" class="big">Open the market</button>
+    </div>
+  </div>
+
+  <div id="overlay-summary" class="overlay hidden">
+    <div class="card">
+      <h2 id="summary-title">Day 1 — books closed</h2>
+      <div id="summary-body"></div>
+      <button id="btn-nextday" class="big">Next day</button>
+    </div>
+  </div>
+
+  <div id="overlay-end" class="overlay hidden">
+    <div class="card">
+      <h2 id="end-title">Lantern Row is yours!</h2>
+      <div id="end-body"></div>
+      <button id="btn-again" class="big">Play again</button>
+      <button id="btn-title-again" class="plain">Back to title</button>
+    </div>
+  </div>
+
+  <div id="overlay-help" class="overlay hidden">
+    <div class="card">
+      <h2>How to play</h2>
+      <p><b>Build:</b> click an empty plot, then a stall card (or press 1–6). Six stall
+      types, from the $60 Noodle Cart to the $350 Music Stage, which draws 45% more visitors.</p>
+      <p><b>Serve:</b> customers queue at your stalls. A hired hand halves serving time
+      and costs $25 a day. Upgrade a stall once for bigger tickets and faster service.</p>
+      <p><b>Money:</b> rent ($15/day, free on Day 1) plus wages and upkeep are taken every morning.
+      Tips, a happy crowd and lantern light all raise your fame, and fame brings more visitors.</p>
+      <p><b>Win:</b> reach $2,500 net worth (cash + stall value) by the end of Day 14.
+      Go below $0 and the market is bankrupt.</p>
+      <p><b>Events:</b> festival nights flood the square, rain thins it out, and a food
+      critic sometimes visits — serve them fast for a $25 tip.</p>
+      <button id="help-close" class="big">Got it</button>
+    </div>
+  </div>
+
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
