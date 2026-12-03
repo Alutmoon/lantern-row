@@ -1,6 +1,8 @@
 # Lantern Row — Night Market Tycoon
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400)
+[![make.fun · best-tycoon-game-20261203-0400](https://make.fun/badge/best-tycoon-game-20261203-0400.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400?utm_source=github&utm_medium=readme&utm_campaign=best-tycoon-game-20261203-0400)
+[![rank](https://make.fun/badge/best-tycoon-game-20261203-0400/Alutmoon/lantern-row/rank.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-tycoon-game-20261203-0400)
+[![reward](https://make.fun/badge/best-tycoon-game-20261203-0400/Alutmoon/lantern-row/reward.svg)](https://make.fun/bounty/best-tycoon-game-20261203-0400?utm_source=github&utm_medium=readme&utm_campaign=best-tycoon-game-20261203-0400)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Lantern Row** is a complete, original tycoon game built for make.fun's
